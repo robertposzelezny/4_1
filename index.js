@@ -19,8 +19,8 @@ app.get("/math/rectangle/:width/:height", (req, res) => {
   const b = parseFloat(req.params.height);
 
   const result = {
-    area: (a * b).toFixed(2),
-    circumference: (2 * a + 2 * b).toFixed(2),
+    area: a * b,
+    perimeter: 2 * a + 2 * b,
   };
 
   res.json(result);
